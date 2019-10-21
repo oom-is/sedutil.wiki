@@ -13,7 +13,7 @@ For users who need mostly a "standalone" ability to manage OPAL self-encrypting 
 If the only operating system needed is Linux, then kernel-native support is a great way to do it.  However, a large percentage of even the most IT-savvy folks still have to boot Windows occasionally, and some of us spend most of our days in Windows-only (or Windows-mostly) environments on the desktop or laptop.
 
 ## Why not Bitlocker?
-Bitlocker is the Microsoft-recommended product for disk encryption (full or partial) and is integrated into Windows 7 and later. However...well, this section got so long it got its [own page](Bitlocker.md).  For starters, let's assume for the moment that running Windows on the PC at least some of the time is a requirement, but Linux must also be supported with full-disk encryption...Bitlocker really doesn't allow that.
+Bitlocker is the Microsoft-recommended product for disk encryption (full or partial) and is integrated into Windows 7 and later. However...well, this section got so long it got its [own page](Bitlocker).  For starters, let's assume for the moment that running Windows on the PC at least some of the time is a requirement, but Linux must also be supported with full-disk encryption...Bitlocker really doesn't allow that.
 
 ## SEDutil?
 Yep, SEDutil. SEDutil was originally written by r0m30 as "msed" and later adopted by the Drive Trust Alliance, an organization sponsored by Bright Plaza Inc. (both of which organizations have strong involvement from...Bob Thibadeau). That's why we're here.  Well, I make no assumptions - but at least that's why *I'm* here.
