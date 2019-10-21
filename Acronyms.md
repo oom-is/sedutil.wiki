@@ -1,0 +1,10 @@
+ACE = Access Control Element
+BIOS = Basic Input/Output System.  Not a standard, other than "most relatively modern BIOS variants still behave in ways similar to the original IBM PC".
+CSM = Compatibility Support Module.  Allows UEFI-based systems to boot BIOS-style disks, peripherals, etc.  Sometimes referred to as "Legacy Boot".
+EFI = Extensible Firmware Interface
+SED = Self Encrypting Disk
+SSD = Solid State Disk
+TCG = Trusted Computing Group
+TPer = Trusted Peripheral.  Essentially, the OPAL-compliant "thing" (firmware+chipset) that provides OPAL functionality and an interface between the host PC and a "Storage Device" (usually a hard disk, either magnetic or solid state)
+TPM = Trusted Platform Module
+UEFI = Unified Extensible Firmware Interface
