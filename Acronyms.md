@@ -8,12 +8,12 @@ AES | Advanced Encryption Standard | A FIPS 140-2 compliant symmetric algorithm,
 ATA | AT Attachment | ATA, or more properly PATA (Parallel ATA), is an older disk connectivity standard derived from the even older Western Digital IDE (Individual Drive Electronics) interface.  PATA and IDE have basically zero overlap with SEDutil so they won't be discussed further; they're only here to make the acronyms list complete.
 BIOS | Basic Input/Output System | The way that "computers (really PCs) always used to boot".  Not a formal standard, and usually defined by behavior as in "most relatively modern BIOS variants still have backward compatibility to the original IBM PC".  Being replaced gradually by UEFI.
 CSM | Compatibility Support Module | Allows UEFI-based systems to boot BIOS-style disks, peripherals, etc.  Sometimes referred to as "Legacy Boot".
-EFI | Extensible Firmware Interface
-GPT | GUID Partition Table | Partitioning method usually used on UEFI-based PCs.  See also [Wikipedia](https://en.wikipedia.org/wiki/GUID_Partition_Table)
+EFI | Extensible Firmware Interface |
+GPT | GUID Partition Table | Disk partitioning method usually used on UEFI-based PCs.  See also [Wikipedia](https://en.wikipedia.org/wiki/GUID_Partition_Table)
 GUDID | Globally Unique Serial Number | Why not GUSN?  Just because.
 LBA | Logical Block Address (or Addressing) |
 LSB | Least Significant Bit(s) | When numbers are written in binary notation, the least significant bits (rightmost) would be first the ones bit, then the twos bit, then the fours bit, etc.
-LU | Logical Unit |
+LU | Logical Unit | In SCSI, an individual SCSI device was a Logical Unit. AFAICT this has carried forward into the TCG Opal spec...somehow.
 MBR | Master Boot Record | See [Wikipedia](https://en.wikipedia.org/wiki/Master_boot_record) for details.  Note that in SEDutil as well as in the TCG Opal spec and vendor docs for SEDs, the 128MB shadow PBA area that is visible when the drive is fully locked is often referred to as the "MBR table" even if the drive is UEFI and partitioned using GPT.
 MSB | Most Significant Bit(s) | Essentially the opposite of LSB above - the leftmost bits of a number written in binary notation.
 MSID | Manufacturer SID | See discussion under SID
