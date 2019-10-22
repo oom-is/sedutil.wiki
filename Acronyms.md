@@ -1,6 +1,6 @@
-My goal in listing all the "alphabet soup" below was to try to ensure that anyone who tried to read the TCG Opal specifications, or any code written by people who had read those specs, had at least a fighting chance of finding what all the acronyms and terms actually mean.  
+My goal in listing all the "alphabet soup" below was to try to ensure that anyone who tried to read the TCG Opal specifications, or any code written by people who had read those specs, had at least a fighting chance of understanding what all the acronyms and terms actually mean.  
 
-These are my definitions - there are many like them, but these are mine.  At the same time, if someone has a better one...then Please - send it in.
+These are my definitions - there are many like them, but these are mine.  At the same time, if someone has a better one...then please send it in.
 
 Acronym or Term | Breakout                   | Notes
 ----------------|----------------------------|--------------
