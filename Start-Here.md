@@ -1,3 +1,5 @@
+[Zeroth, feel free at any point to refer to the [Acronyms](Acronyms) page.]
+
 First, for reasons that should be very obvious as you read on, special thanks to [Bob Thibadeau](http://www.cs.cmu.edu/~rht/) and Mike "r0m30" Romeo without whom we would almost certainly not have SEDutil as it stands today.
 
 Second, a few words about different "whys".
