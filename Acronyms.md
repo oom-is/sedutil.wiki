@@ -17,6 +17,7 @@ LBA | Logical Block Address (or Addressing) |
 LSB | Least Significant Bit(s) | When numbers are written in binary notation, the least significant bits (rightmost) would be first the ones bit, then the twos bit, then the fours bit, etc.
 LU | Logical Unit | In SCSI, an individual SCSI device was a Logical Unit. AFAICT this has carried forward into the TCG Opal spec...somehow.
 MBR | Master Boot Record | See [Wikipedia](https://en.wikipedia.org/wiki/Master_boot_record) for details.  Note that in SEDutil as well as in the TCG Opal spec and vendor docs for SEDs, the 128MB shadow PBA area that is visible when the drive is fully locked is often referred to as the "MBR table" even if the drive is UEFI and partitioned using GPT.
+MEK | Media Encryption Key | The actual key which is used to encrypt the storage device contents with AES-256.  Unsurprisingly, this is a 256 bit symmetric AES key.  Access to this key is controlled by the TPer based on some sort of credentials or authentication (depending on whether this is a TCG Opal or Enterprise drive, etc.)
 MSB | Most Significant Bit(s) | Essentially the opposite of LSB above - the leftmost bits of a number written in binary notation.
 MSID | Manufacturer SID | See discussion under SID
 NAK | Non-Acknowledgement |
